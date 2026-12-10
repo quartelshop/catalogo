@@ -313,7 +313,7 @@ tr.group td{font-family:var(--f-head);font-weight:800;font-style:italic;font-siz
         if (m.lacrado[g]) out.push({cls:'lac', kind:'Lacrado', tag:'Novo', list:m.lacrado[g], facts:['Novo, lacrado de fábrica', APPLE1]});
         if (m.ativado && m.ativado[g]) out.push({cls:'ativ', kind:'Ativado', tag:'Novo', list:m.ativado[g], facts:['Novo, aberto e já ativado']});
         if (m.cpo[g]) out.push({cls:'cpo', kind:'CPO', tag:'Certificado Apple', list:m.cpo[g], facts:['Recondicionado e certificado pela Apple', APPLE1, '+ ' + LOJA3]});
-        if (m.semi[g] != null) out.push({cls:'semi', kind:'Seminovo', tag:'Revisado', price:m.semi[g], list:(m.semicor && m.semicor[g] && m.semicor[g].length) ? m.semicor[g] : undefined, facts:['Sem marcas de uso', 'Bateria acima de 85%', 'Revisado, higienizado e com cabo novo', LOJA3]});
+        if (m.semi[g] != null) out.push({cls:'semi', kind:'Seminovo', tag:'Revisado', price:m.semi[g], list:(m.semicor && m.semicor[g] && m.semicor[g].length) ? m.semicor[g] : undefined, facts:['Em ótimo estado de conservação', 'Bateria acima de 85%', 'Revisado', LOJA3]});
         return out;
       },
       diff: st => {
